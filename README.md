@@ -24,10 +24,6 @@ This deliberately differs from data-center siting and school-bus routing. It is 
 - Shows returned evidence with its source, source URL, and confidence where Mireye supplies them.
 - Clearly labels limitations and avoids presenting a score as a safety approval.
 
-## Before the interview
-
-Run at least three contrasting US sites with a valid token and save screenshots. The implementation uses Mireye's public field catalog as of July 2026 and tolerates either a top-level response or a nested `fields` response; inspect results again before a final demo in case the catalog changes.
-
 ## Likely limitations to discuss
 
 - The tool cannot assess shelter capacity, ADA access, generators, staff availability, or community demand from a coordinate alone.
