@@ -1,0 +1,2 @@
+"""Resilience Hub Planner application."""
+

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Resilience Hub Planner</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <main>
+      <p class="eyebrow">MIREYE FIELD INTELLIGENCE</p>
+      <h1>Resilience Hub Planner</h1>
+      <p class="lede">Screen a prospective cooling or emergency-support site using cited terrain, hazard, built-environment, and utility signals.</p>
+      <section class="panel">
+        <form id="analysis-form">
+          <label>Site name <input id="site_name" value="Candidate site" maxlength="80" required></label>
+          <div class="coordinates">
+            <label>Latitude <input id="latitude" type="number" step="any" min="18" max="72" value="38.9072" required></label>
+            <label>Longitude <input id="longitude" type="number" step="any" min="-180" max="-65" value="-77.0369" required></label>
+          </div>
+          <button type="submit">Evaluate site</button>
+        </form>
+        <p id="status" role="status"></p>
+      </section>
+      <section id="result" class="result" hidden></section>
+      <p class="disclaimer">Preliminary screening only. Local emergency-management, accessibility, capacity, and community-needs validation are required before a site is selected.</p>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
+
